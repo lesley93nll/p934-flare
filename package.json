@@ -1,0 +1,13 @@
+{
+  "name": "p934-flare",
+  "version": "1.0.0",
+  "author": "Platform 9 3/4",
+  "description": "A red distress flare above a dead body, so help can find it from afar. Standalone.",
+  "license": "UNLICENSED",
+  "mafiahub": {
+    "serverScripts": ["server.js"],
+    "clientScripts": ["client.js"],
+    "files": ["client.js", "hint.html"],
+    "errorBehavior": "restart"
+  }
+}
